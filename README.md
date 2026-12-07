@@ -1,6 +1,6 @@
-# Grand Mark & Co
+# GRANDMARK & CO
 
-Corporate visibility and enquiry website for Grand Mark & Co Trading Limited.
+Corporate visibility and enquiry website for GRANDMARK & CO Trading Limited.
 
 ## Stack
 
