@@ -5,13 +5,13 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://grandmarkco.com"),
   title: {
-    default: "Grand Mark & Co | Sourcing Confidence. Supplying Progress.",
-    template: "%s | Grand Mark & Co",
+    default: "GRANDMARK & CO | Sourcing Confidence. Supplying Progress.",
+    template: "%s | GRANDMARK & CO",
   },
   description:
-    "Grand Mark & Co supplies mono carton packaging and dependable sourcing solutions for businesses across Nigeria.",
+    "GRANDMARK & CO supplies mono carton packaging and dependable sourcing solutions for businesses across Nigeria.",
   openGraph: {
-    title: "Grand Mark & Co",
+    title: "GRANDMARK & CO",
     description: "Sourcing confidence. Supplying progress.",
     type: "website",
     locale: "en_NG",
