@@ -39,6 +39,20 @@ button { cursor:pointer; }
 
 /* Brand photography supplied by GRANDMARK & CO. */
 .solution-card-image { background-image:linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.82)),url("/images/carton-samples.jpeg"); }
+.solution-card-image { background-image:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.82)),url("/images/medicine-box-mockup.png"); }
 .editorial-image.packaging { background-image:linear-gradient(135deg,rgba(0,0,0,.18),transparent),url("/images/carton-samples.jpeg"); }
 .editorial-image.factory { background-image:linear-gradient(135deg,rgba(0,0,0,.25),transparent),url("/images/carton-production.jpeg"); }
 .product-card-image { background-image:linear-gradient(145deg,rgba(0,0,0,.08),rgba(0,0,0,.35)),url("/images/carton-samples.jpeg"); }
+.product-card-image { background-image:linear-gradient(145deg,rgba(0,0,0,.04),rgba(0,0,0,.18)),url("/images/medicine-box-mockup.png"); filter:none; }
+.carton-reference-section { background:#ecece9; }
+.carton-gallery { display:grid; grid-template-columns:repeat(2,1fr); gap:18px; }
+.carton-gallery-item { margin:0; background:var(--white); }
+.carton-gallery-frame { position:relative; min-height:330px; overflow:hidden; background:#e7e7e3; }
+.carton-gallery-frame img { object-fit:cover; transition:transform .35s ease; }
+.carton-gallery-item:hover .carton-gallery-frame img { transform:scale(1.03); }
+.carton-gallery-item.dieline .carton-gallery-frame { background:#fff; }
+.carton-gallery-item.dieline .carton-gallery-frame img { object-fit:contain; }
+.carton-gallery-item figcaption { display:flex; flex-direction:column; gap:5px; padding:18px 20px 20px; }
+.carton-gallery-item figcaption strong { font-size:16px; font-weight:500; }
+.carton-gallery-item figcaption span { color:var(--grey); font-size:13px; }
+@media (max-width:560px) { .carton-gallery { grid-template-columns:1fr; } .carton-gallery-frame { min-height:280px; } }
