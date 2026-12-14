@@ -2,15 +2,38 @@ import type { Metadata, Viewport } from "next";
 import { SiteHeader, SiteFooter } from "@/components/site-shell";
 import "./globals.css";
 
+const siteUrl = "https://grand-mark-co.vercel.app";
+const businessDescription =
+  "GRANDMARK & CO supplies mono carton packaging and dependable supply solutions for businesses across Nigeria.";
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      name: "GRANDMARK & CO",
+      url: siteUrl,
+      logo: `${siteUrl}/brand/grandmark-mark-black.png`,
+      description: businessDescription,
+      areaServed: "Nigeria",
+      knowsAbout: [
+        "Mono carton packaging",
+        "Commercial product supply",
+        "Industrial product supply",
+      ],
+    },
+    { "@type": "WebSite", name: "GRANDMARK & CO", url: siteUrl },
+  ],
+};
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://grandmarkco.com"),
+  metadataBase: new URL(siteUrl),
   applicationName: "GRANDMARK & CO",
   title: {
-    default: "GRANDMARK & CO | Quality Products. Reliable Supply.",
+    default: "GRANDMARK & CO | Premium, precise, professional.",
     template: "%s | GRANDMARK & CO",
   },
-  description:
-    "GRANDMARK & CO supplies mono carton packaging and dependable supply solutions for businesses across Nigeria.",
+  description: businessDescription,
   manifest: "/site.webmanifest",
   icons: {
     icon: [
@@ -29,9 +52,16 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "GRANDMARK & CO",
-    description: "Quality products. Reliable supply.",
+    description: "Premium, precise, professional.",
     type: "website",
     locale: "en_NG",
+    siteName: "GRANDMARK & CO",
+    url: siteUrl,
+  },
+  twitter: {
+    card: "summary",
+    title: "GRANDMARK & CO",
+    description: "Premium, precise, professional.",
   },
 };
 
@@ -44,6 +74,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
         <SiteHeader />
         <main>{children}</main>
         <SiteFooter />

@@ -2,7 +2,11 @@ import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { SectionIntro } from "@/components/site-shell";
 
-export const metadata = { title: "About us" };
+export const metadata = {
+  title: "About us",
+  description:
+    "Learn how GRANDMARK & CO connects businesses with dependable products, procurement and supply solutions.",
+};
 
 export default function AboutPage() { return <>
   <section className="page-hero"><div className="container"><span className="eyebrow">About GRANDMARK &amp; CO</span><h1>Confidence in every commercial conversation.</h1><p>We are a diversified commercial and industrial enterprise focused on products, procurement and supply solutions that support business operations and industrial production.</p><div className="breadcrumb"><Link href="/">Home</Link> &nbsp;/&nbsp; About us</div></div></section>

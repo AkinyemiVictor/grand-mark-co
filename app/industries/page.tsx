@@ -1,7 +1,11 @@
 import Link from "next/link";
 import { Icon } from "@/components/icons";
 import { SectionIntro } from "@/components/site-shell";
-export const metadata = { title: "Industries we serve" };
+export const metadata = {
+  title: "Industries we serve",
+  description:
+    "GRANDMARK & CO supports manufacturing, consumer goods, food processing, healthcare, agriculture and commercial businesses.",
+};
 const industries = [["Manufacturing", "Packaging and production supply requirements for factories and manufacturers.", "factory"], ["Consumer goods", "Carton packaging for products that need a considered route from production to market.", "box"], ["Food processing", "Discuss packaging requirements for processed and packaged food products.", "spark"], ["Pharmaceuticals & healthcare", "Enquire about suitable packaging requirements for your product and compliance needs.", "shield"], ["Agriculture", "Supply conversations for businesses operating across the agricultural value chain.", "globe"], ["Commercial businesses", "Practical supply support for businesses with recurring or one-off requirements.", "quote"]] as const;
 export default function IndustriesPage() { return <>
   <section className="page-hero"><div className="container"><span className="eyebrow">Industries we serve</span><h1>Supply support for the work behind the scenes.</h1><p>We welcome enquiries from different industries. Suitability depends on your product, production requirements and the specifications we agree together.</p><div className="breadcrumb"><Link href="/">Home</Link> &nbsp;/&nbsp; Industries</div></div></section>

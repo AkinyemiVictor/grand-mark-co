@@ -2,7 +2,11 @@ import Link from "next/link";
 import Image from "next/image";
 import { Icon } from "@/components/icons";
 import { SectionIntro } from "@/components/site-shell";
-export const metadata = { title: "Products & solutions" };
+export const metadata = {
+  title: "Mono carton packaging",
+  description:
+    "Explore GRANDMARK & CO mono carton packaging solutions for beauty, healthcare and consumer products across Nigeria.",
+};
 export default function ProductsPage() { return <>
   <section className="page-hero"><div className="container"><span className="eyebrow">Products &amp; solutions</span><h1>Packaging shaped around your product.</h1><p>Our initial live category is mono carton packaging, supplied through a specification-led enquiry and quotation process.</p><div className="breadcrumb"><Link href="/">Home</Link> &nbsp;/&nbsp; Products &amp; solutions</div></div></section>
   <section className="section"><div className="container"><div className="product-card"><div className="product-card-image" role="img" aria-label="Carton packaging ready for supply" /><div className="product-card-content"><span className="eyebrow">Active category</span><h3>Mono carton packaging</h3><p>We provide supply solutions for various types and styles of mono carton packaging across a broad range of applications.</p><div className="product-meta"><div className="meta-item"><small>Quantity</small><strong>Minimum 1,000 pieces</strong></div><div className="meta-item"><small>Specification</small><strong>Reviewed for quotation</strong></div><div className="meta-item"><small>Design &amp; artwork</small><strong>Customer artwork accepted</strong></div><div className="meta-item"><small>Delivery</small><strong>Nationwide enquiries</strong></div></div><Link className="button button-primary" href="/enquire">Discuss your packaging <Icon name="arrow" size={18} /></Link></div></div></div></section>

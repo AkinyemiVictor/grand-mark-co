@@ -1,6 +1,10 @@
 import Link from "next/link";
 import { Icon } from "@/components/icons";
-export const metadata = { title: "Contact us" };
+export const metadata = {
+  title: "Contact us",
+  description:
+    "Contact GRANDMARK & CO about mono carton packaging and dependable commercial supply solutions across Nigeria.",
+};
 export default function ContactPage() { return <>
   <section className="page-hero"><div className="container"><span className="eyebrow">Contact GRANDMARK &amp; CO</span><h1>Let&apos;s make the next step clear.</h1><p>Tell us what you are looking for and we&apos;ll direct your enquiry to the right conversation.</p><div className="breadcrumb"><Link href="/">Home</Link> &nbsp;/&nbsp; Contact us</div></div></section>
   <section className="section"><div className="container contact-grid"><div className="copy-block"><span className="eyebrow">Get in touch</span><h2>We&apos;re ready to hear the brief.</h2><p>For a product or supply enquiry, use the form and include as much detail as you have. A member of the team can follow up manually.</p><div className="contact-list"><div className="contact-item"><Icon name="mail" /><div><strong>Email</strong><a href="mailto:grandmarkco1@gmail.com">grandmarkco1@gmail.com</a></div></div><div className="contact-item"><Icon name="phone" /><div><strong>WhatsApp</strong><span>Full business number coming soon</span></div></div><div className="contact-item"><Icon name="globe" /><div><strong>Coverage</strong><span>Nationwide delivery enquiries across Nigeria</span></div></div></div></div><div className="enquiry-form"><div className="form-heading"><span className="eyebrow">Quick contact</span><h2>Send an email enquiry</h2><p>For product details and quote requests, the full enquiry form captures everything we need.</p></div><Link className="button button-primary" href="/enquire">Open the enquiry form <Icon name="arrow" size={18} /></Link><div style={{marginTop:"27px", paddingTop:"24px", borderTop:"1px solid #d7dfdc"}}><p style={{fontSize:"13px", color:"#64747a", marginBottom:"8px"}}>Or email us directly</p><a className="text-link" href="mailto:grandmarkco1@gmail.com">grandmarkco1@gmail.com <Icon name="arrow" size={17} /></a></div></div></div></section>
