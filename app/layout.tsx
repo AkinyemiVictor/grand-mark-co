@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://grandmarkco.com"),
   applicationName: "GRANDMARK & CO",
   title: {
-    default: "GRANDMARK & CO | Reliable Supply. Supplying Progress.",
+    default: "GRANDMARK & CO | Quality Products. Reliable Supply.",
     template: "%s | GRANDMARK & CO",
   },
   description:
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "GRANDMARK & CO",
-    description: "Reliable supply. Supplying progress.",
+    description: "Quality products. Reliable supply.",
     type: "website",
     locale: "en_NG",
   },
