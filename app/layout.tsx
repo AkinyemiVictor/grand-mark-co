@@ -6,11 +6,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://grandmarkco.com"),
   applicationName: "GRANDMARK & CO",
   title: {
-    default: "GRANDMARK & CO | Sourcing Confidence. Supplying Progress.",
+    default: "GRANDMARK & CO | Reliable Supply. Supplying Progress.",
     template: "%s | GRANDMARK & CO",
   },
   description:
-    "GRANDMARK & CO supplies mono carton packaging and dependable sourcing solutions for businesses across Nigeria.",
+    "GRANDMARK & CO supplies mono carton packaging and dependable supply solutions for businesses across Nigeria.",
   manifest: "/site.webmanifest",
   icons: {
     icon: [
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "GRANDMARK & CO",
-    description: "Sourcing confidence. Supplying progress.",
+    description: "Reliable supply. Supplying progress.",
     type: "website",
     locale: "en_NG",
   },

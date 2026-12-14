@@ -57,3 +57,4 @@ button { cursor:pointer; }
 .carton-gallery-item figcaption strong { font-size:16px; font-weight:500; }
 .carton-gallery-item figcaption span { color:var(--grey); font-size:13px; }
 @media (max-width:560px) { .carton-gallery { grid-template-columns:1fr; } .carton-gallery-frame { min-height:280px; } }
+.eyebrow:before { content:none; display:none; }
